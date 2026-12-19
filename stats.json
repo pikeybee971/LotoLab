@@ -1,9 +1,9 @@
 {
   "status": "Données FDJ actualisées automatiquement",
-  "updated": "18/12/2026 09:35 UTC",
+  "updated": "19/12/2026 09:12 UTC",
   "games": {
     "EuroMillions": {
-      "draws": 717,
+      "draws": 718,
       "main": [
         {
           "n": 35,
@@ -11,7 +11,7 @@
         },
         {
           "n": 42,
-          "count": 86
+          "count": 87
         },
         {
           "n": 10,
@@ -23,7 +23,7 @@
         },
         {
           "n": 34,
-          "count": 82
+          "count": 83
         },
         {
           "n": 17,
@@ -42,7 +42,15 @@
           "count": 80
         },
         {
+          "n": 44,
+          "count": 79
+        },
+        {
           "n": 47,
+          "count": 79
+        },
+        {
+          "n": 48,
           "count": 79
         },
         {
@@ -50,15 +58,7 @@
           "count": 78
         },
         {
-          "n": 44,
-          "count": 78
-        },
-        {
           "n": 45,
-          "count": 78
-        },
-        {
-          "n": 48,
           "count": 78
         },
         {
@@ -142,6 +142,10 @@
           "count": 68
         },
         {
+          "n": 36,
+          "count": 68
+        },
+        {
           "n": 38,
           "count": 68
         },
@@ -151,10 +155,6 @@
         },
         {
           "n": 26,
-          "count": 67
-        },
-        {
-          "n": 36,
           "count": 67
         },
         {
@@ -209,11 +209,11 @@
       "special": [
         {
           "n": 2,
-          "count": 132
+          "count": 133
         },
         {
           "n": 6,
-          "count": 131
+          "count": 132
         },
         {
           "n": 3,
